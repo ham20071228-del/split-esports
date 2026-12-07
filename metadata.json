@@ -1,0 +1,6 @@
+{
+  "name": "SPLIT Esports",
+  "description": "실시간 이스포츠 경기 일정, 라이브 매치 상세, 뉴스 및 팬 커뮤니티 모바일 웹 앱",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
